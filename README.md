@@ -44,7 +44,7 @@ A local-first conversational AI assistant built in Python that combines \*\*stru
 
 
 
-```mermaid```
+```mermaid
 
 flowchart TD
 
