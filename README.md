@@ -44,7 +44,7 @@ A local-first conversational AI assistant built in Python that combines \*\*stru
 
 
 
-```mermaid
+```mermaid```
 
 flowchart TD
 
@@ -260,5 +260,5 @@ local-ai-reasoning-bot/
 
 
 
-This project is open source. \*(Add a `LICENSE` file—such as the MIT License—directly on GitHub via \*\*Add file → Create new file → `LICENSE`\*\*.)\*
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
